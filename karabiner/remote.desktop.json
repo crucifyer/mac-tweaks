@@ -12,7 +12,8 @@
 					"bundle_identifiers": [
 						"^com\\.google\\.Chrome\\.app\\.cmkncekebbebpfilplodngbpllndjkfo$",
 						"^com\\.utmapp\\.UTM$",
-						"^com\\.microsoft\\.rdc\\.macos$"
+						"^com\\.microsoft\\.rdc\\.macos$",
+						"^tv\\.parsec\\.www$"
 					],
 					"type": "frontmost_application_if"
 				}
@@ -52,7 +53,8 @@
 					"bundle_identifiers": [
 						"^com\\.google\\.Chrome\\.app\\.cmkncekebbebpfilplodngbpllndjkfo$",
 						"^com\\.utmapp\\.UTM$",
-						"^com\\.microsoft\\.rdc\\.macos$"
+						"^com\\.microsoft\\.rdc\\.macos$",
+						"^tv\\.parsec\\.www$"
 					],
 					"type": "frontmost_application_if"
 				}
@@ -92,7 +94,8 @@
 					"bundle_identifiers": [
 						"^com\\.google\\.Chrome\\.app\\.cmkncekebbebpfilplodngbpllndjkfo$",
 						"^com\\.utmapp\\.UTM$",
-						"^com\\.microsoft\\.rdc\\.macos$"
+						"^com\\.microsoft\\.rdc\\.macos$",
+						"^tv\\.parsec\\.www$"
 					],
 					"type": "frontmost_application_if"
 				}
@@ -116,7 +119,8 @@
 					"bundle_identifiers": [
 						"^com\\.google\\.Chrome\\.app\\.cmkncekebbebpfilplodngbpllndjkfo$",
 						"^com\\.utmapp\\.UTM$",
-						"^com\\.microsoft\\.rdc\\.macos$"
+						"^com\\.microsoft\\.rdc\\.macos$",
+						"^tv\\.parsec\\.www$"
 					],
 					"type": "frontmost_application_if"
 				}
@@ -140,7 +144,8 @@
 					"bundle_identifiers": [
 						"^com\\.google\\.Chrome\\.app\\.cmkncekebbebpfilplodngbpllndjkfo$",
 						"^com\\.utmapp\\.UTM$",
-						"^com\\.microsoft\\.rdc\\.macos$"
+						"^com\\.microsoft\\.rdc\\.macos$",
+						"^tv\\.parsec\\.www$"
 					],
 					"type": "frontmost_application_if"
 				}
@@ -164,7 +169,8 @@
 					"bundle_identifiers": [
 						"^com\\.google\\.Chrome\\.app\\.cmkncekebbebpfilplodngbpllndjkfo$",
 						"^com\\.utmapp\\.UTM$",
-						"^com\\.microsoft\\.rdc\\.macos$"
+						"^com\\.microsoft\\.rdc\\.macos$",
+						"^tv\\.parsec\\.www$"
 					],
 					"type": "frontmost_application_if"
 				}
