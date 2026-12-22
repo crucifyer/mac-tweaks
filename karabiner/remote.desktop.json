@@ -1,5 +1,6 @@
 {
 	"description": "원격/가상 데스크탑 cmd, option 키 배열 변경, alt+ctrl 사용안함 토글",
+	"enabled": true,
 	"manipulators": [
 		{
 			"conditions": [
@@ -181,6 +182,33 @@
 				"modifiers": { "optional": ["any"] }
 			},
 			"to": [{ "key_code": "right_control" }],
+			"type": "basic"
+		},
+		{
+			"conditions": [
+				{
+					"name": "remote_virtual_donot_swap_flag",
+					"type": "variable_unless",
+					"value": "1"
+				},
+				{
+					"bundle_identifiers": [
+						"^tv\\.parsec\\.www$"
+					],
+					"type": "frontmost_application_if"
+				}
+			],
+			"description": "Parsec 에서 fn + shift + backspace > shift + delete",
+			"from": {
+				"key_code": "delete_or_backspace",
+				"modifiers": { "mandatory": ["fn", "shift"] }
+			},
+			"to": [
+				{
+					"key_code": "delete_forward",
+					"modifiers": ["shift"]
+				}
+			],
 			"type": "basic"
 		}
 	]
